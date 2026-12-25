@@ -1,0 +1,15 @@
+{"v":1,
+"wall":{"same":true,"byMon":{"0":"forest"},"fit":"cover","zoom":1,"blur":0,"sat":1,"bright":1,"speed":1,"mute":true,"parallax":true},
+"library":[],
+"playlist":{"on":false,"every":10,"shuffle":false,"ids":["forest","pine","aurora"]},
+"widgets":[
+{"id":"w1","type":"clock","mon":"0","x":50,"y":27,"scale":1,"opt":{"style":"big","lang":"en","h12":true,"sec":false}},
+{"id":"w2","type":"bars","mon":"0","x":50,"y":50,"scale":0.8,"opt":{"style":"bars"}},
+{"id":"w3","type":"music","mon":"0","x":50,"y":64,"scale":1,"opt":{"style":"card"}},
+{"id":"w4","type":"todo","mon":"0","x":86,"y":20,"scale":0.9,"opt":{"title":"Дела","items":[{"t":"Настроить свой рабочий стол","done":false}]}}],
+"effects":{"on":true,"kind":"season","amount":45,"size":50,"wind":30,"edge":false,"edgeMusic":true,"accentFromWall":true,"accent":"#a99bff"},
+"look":{"taskbar":"normal","tint":"#1b1630","opacity":40,"hideIcons":false,"glass":45,"shape":"full","explorer":false,"exGlass":15,"dock":true,"dockHide":true,"dockSize":52,"start":true,"corner":true,"startGlass":18,"dockMag":22,"dockTint":"#22283a","dockApps":null},
+"modes":{"game":false,"streamer":false,"music":false},
+"streamerHide":["todo","note","cal","photo"],
+"presets":[],
+"settings":{"fps":30,"quality":"mid","autostart":false,"pauseFull":true,"gameHide":true,"gamePause":true}}
